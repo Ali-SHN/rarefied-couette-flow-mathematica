@@ -1,5 +1,4 @@
 *.nb text linguist-language=Mathematica whitespace=-blank-at-eol,-blank-at-eof
 *.txt text eol=lf
 *.md text eol=lf
-*.ps1 text eol=crlf
 *.svg text eol=lf

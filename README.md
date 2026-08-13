@@ -10,7 +10,11 @@
   <img src="https://img.shields.io/badge/status-reproducible-159957" alt="Reproducible">
 </p>
 
-![Overview of the included shear-stress and velocity-profile data](docs/figures/results-overview.svg)
+<p align="center">
+  <img src="docs/figures/generalized-couette-vs-dsmc.jpeg" width="68%" alt="Generalized Couette-flow velocity profiles compared with DSMC data at three Knudsen numbers">
+</p>
+
+<p align="center"><sub>Project-report result: generalized Couette-flow profiles compared with DSMC data at Kn = 0.23, 2.3, and 11.3.</sub></p>
 
 ## Overview
 
@@ -29,6 +33,15 @@ The work was developed for a graduate micro/nanofluidics Project‑Q and is orga
 
 The original assignment also includes comparisons at `Kn = 0.23`, `2.3`, and `11.3`, a dimensionless slip-length study, transient shear-stress evaluation, and free-molecular cases at `Kn = 10` with oscillation parameters `1` and `2.5`.
 
+## Selected results from the project report
+
+<p align="center">
+  <img src="docs/figures/slip-length-vs-dsmc.jpeg" width="49%" alt="Dimensionless slip length from the generalized model and DSMC data">
+  <img src="docs/figures/free-molecular-velocity.png" width="49%" alt="Normalized free-molecular velocity amplitude across the channel">
+</p>
+
+These are the original result figures embedded in the project report; no synthetic repository graphics are used.
+
 ## Repository structure
 
 ```text
@@ -39,7 +52,6 @@ The original assignment also includes comparisons at `Kn = 0.23`, `2.3`, and `11
 │   ├── data-dictionary.md
 │   ├── methodology.md
 │   └── figures/
-├── scripts/plot-results.ps1    # Regenerates the README overview
 ├── CITATION.cff
 └── README.md
 ```
@@ -52,12 +64,6 @@ The notebooks use paths relative to `NotebookDirectory[]`; no user-specific dire
 2. Open the notebooks in Wolfram Mathematica 11.1 or a newer compatible release.
 3. Evaluate notebooks in filename order. The numbered names follow the analytical progression.
 4. For the comparison notebooks, confirm that `data/reference-curves` remains adjacent to `notebooks`.
-5. To rebuild the repository overview on Windows, run:
-
-   ```powershell
-   pwsh -File scripts/plot-results.ps1
-   ```
-
 Cached notebook outputs are retained so the principal results remain inspectable before reevaluation.
 
 ## Skills demonstrated
