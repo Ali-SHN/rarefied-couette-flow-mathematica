@@ -1,0 +1,13 @@
+# Local source bundle retained outside the curated repository surface
+/project 1/
+/Project1-Q.pdf
+
+# Wolfram and Office transient files
+*.autosave
+*.bak
+~$*
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini

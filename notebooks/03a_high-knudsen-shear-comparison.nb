@@ -1,0 +1,1566 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 11.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     66721,       1558]
+NotebookOptionsPosition[     64516,       1510]
+NotebookOutlinePosition[     64860,       1525]
+CellTagsIndexPosition[     64817,       1522]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"ClearAll", " ", "[", 
+     RowBox[{
+     "\[Pi]xy1", ",", "\[Pi]xy2", ",", "a", ",", "b", ",", "c", ",", "kn"}], 
+     "]"}], ";"}], "\[IndentingNewLine]", "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"a", "=", "0.5297"}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"b", "=", "0.6030"}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"c", "=", "1.6277"}], ";"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"currentmodel", "=", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"a", " ", 
+          SuperscriptBox["kn", "2"]}], "+", 
+         RowBox[{"2", "b", " ", "kn"}]}], ")"}], "   "}], 
+      RowBox[{
+       RowBox[{"a", " ", 
+        SuperscriptBox["kn", "2"]}], "+", 
+       RowBox[{"c", " ", "kn"}], "+", "b"}]]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"\[Pi]xy", "=", 
+     RowBox[{"1", "+", 
+      FractionBox[
+       FractionBox[
+        RowBox[{
+         RowBox[{"2", "b"}], "-", "c"}], "a"], "kn"], "+", 
+      FractionBox[
+       FractionBox[
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "b"}], "-", 
+          RowBox[{"(", 
+           RowBox[{
+            FractionBox[
+             RowBox[{
+              RowBox[{"2", "b"}], "-", "c"}], "a"], "*", "c"}], ")"}]}], 
+         ")"}], "a"], 
+       SuperscriptBox["kn", "2"]]}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{
+    "SetDirectory", "[", RowBox[{"FileNameJoin", "[", RowBox[{"{", RowBox[{RowBox[{"NotebookDirectory", "[", "]"}], ",", "\"\<..\>\"", ",", "\"\<data\>\"", ",", "\"\<reference-curves\>\""}], "}"}], "]"}], "]"}], 
+    ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"data", "=", 
+     RowBox[{"Import", "[", 
+      RowBox[{"\"\<3-2.txt\>\"", ",", "\"\<table\>\""}], "]"}]}], ";"}], 
+   "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"ee", "=", 
+     RowBox[{"ListPlot", "[", 
+      RowBox[{"data", ",", 
+       RowBox[{"PlotStyle", "\[Rule]", "Red"}], ",", 
+       RowBox[{"FrameLabel", "\[Rule]", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"Text", "[", 
+           RowBox[{"Style", "[", 
+            RowBox[{"\"\< kn \>\"", ",", 
+             RowBox[{"FontSize", "\[Rule]", "25"}], ",", "Black"}], "]"}], 
+           "]"}], ",", 
+          RowBox[{"Text", "[", 
+           RowBox[{"Style", "[", 
+            RowBox[{"\"\< \[Pi]xy \>\"", ",", 
+             RowBox[{"FontSize", "\[Rule]", "25"}], ",", "Black"}], "]"}], 
+           "]"}]}], "}"}]}], ",", 
+       RowBox[{"FrameStyle", "\[Rule]", 
+        RowBox[{"Directive", "[", 
+         RowBox[{
+          RowBox[{"FontSize", "\[Rule]", "10"}], ",", "Black"}], "]"}]}], ",", 
+       RowBox[{"ImageSize", "\[Rule]", 
+        RowBox[{"{", 
+         RowBox[{"550", ",", "550"}], "}"}]}], ",", 
+       RowBox[{"AspectRatio", "\[Rule]", "Full"}]}], "]"}]}], ";"}], 
+   "\[IndentingNewLine]", "\[IndentingNewLine]", "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"e", "=", 
+     RowBox[{"Plot", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"currentmodel", ",", "\[Pi]xy"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"kn", ",", "0", ",", "20"}], "}"}], ",", 
+       RowBox[{"AxesStyle", "\[Rule]", 
+        RowBox[{"Directive", "[", 
+         RowBox[{
+          RowBox[{"FontSize", "\[Rule]", "20"}], ",", "Black"}], "]"}]}], ",", 
+       RowBox[{"Frame", "\[Rule]", "True"}], ",", 
+       RowBox[{"PlotLegends", "\[Rule]", 
+        RowBox[{"Placed", "[", 
+         RowBox[{
+          RowBox[{"LineLegend", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{
+              RowBox[{"Directive", "[", 
+               RowBox[{
+                RowBox[{"Darker", "[", "Cyan", "]"}], ",", 
+                RowBox[{"Thickness", "[", "0.005", "]"}]}], "]"}], ",", 
+              "\[IndentingNewLine]", 
+              RowBox[{"Directive", "[", 
+               RowBox[{
+                RowBox[{"Lighter", "[", "Blue", "]"}], ",", 
+                RowBox[{"Thickness", "[", "0.005", "]"}]}], "]"}]}], "}"}], 
+            ",", 
+            RowBox[{"{", 
+             RowBox[{"\"\<currentmodel\>\"", ",", "\"\<\[Pi]xy\>\""}], "}"}], 
+            ",", 
+            RowBox[{"LegendFunction", "\[Rule]", "\"\<Frame\>\""}], ",", 
+            RowBox[{"LabelStyle", "\[Rule]", 
+             RowBox[{"{", 
+              RowBox[{"FontSize", "\[Rule]", "12"}], "}"}]}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{"Scaled", "[", 
+             RowBox[{"{", 
+              RowBox[{"0.2", ",", "0.35"}], "}"}], "]"}], ",", 
+            RowBox[{"{", 
+             RowBox[{"0", ",", " ", "01"}], "}"}]}], "}"}]}], "]"}]}], ",", 
+       "\[IndentingNewLine]", 
+       RowBox[{"FrameLabel", "\[Rule]", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"Text", "[", 
+           RowBox[{"Style", "[", 
+            RowBox[{"\"\< kn \>\"", ",", 
+             RowBox[{"FontSize", "\[Rule]", "25"}], ",", "Black"}], "]"}], 
+           "]"}], ",", 
+          RowBox[{"Text", "[", 
+           RowBox[{"Style", "[", 
+            RowBox[{"\"\< \[Pi]xy \>\"", ",", 
+             RowBox[{"FontSize", "\[Rule]", "25"}], ",", "Black"}], "]"}], 
+           "]"}]}], "}"}]}], ",", 
+       RowBox[{"FrameStyle", "\[Rule]", 
+        RowBox[{"Directive", "[", 
+         RowBox[{
+          RowBox[{"FontSize", "\[Rule]", "10"}], ",", "Black"}], "]"}]}], ",", 
+       RowBox[{"ImageSize", "\[Rule]", 
+        RowBox[{"{", 
+         RowBox[{"550", ",", "550"}], "}"}]}], ",", 
+       RowBox[{"AspectRatio", "\[Rule]", "Full"}], ",", "\[IndentingNewLine]", 
+       RowBox[{"PlotStyle", "\[Rule]", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"Directive", "[", 
+           RowBox[{
+            RowBox[{"Darker", "[", "Cyan", "]"}], ",", 
+            RowBox[{"Thickness", "[", "0.005", "]"}]}], "]"}], ",", 
+          RowBox[{"Directive", "[", 
+           RowBox[{
+            RowBox[{"Darker", "[", "Blue", "]"}], ",", 
+            RowBox[{"Thickness", "[", "0.005", "]"}]}], "]"}]}], "}"}]}]}], 
+      "]"}]}], ";"}]}]}]], "Input",
+ CellChangeTimes->{{3.703475695735676*^9, 3.7034761274475017`*^9}, {
+   3.7034761618708925`*^9, 3.7034762034037685`*^9}, {3.7034763759133115`*^9, 
+   3.703476389841156*^9}, 3.70347642139958*^9, 3.703476471218988*^9, {
+   3.703477400143841*^9, 3.703477405744587*^9}, {3.703493442690067*^9, 
+   3.7034934434215565`*^9}, {3.70349396246006*^9, 3.703494042295395*^9}, {
+   3.703494356191542*^9, 3.703494385626198*^9}, {3.703498317270271*^9, 
+   3.7034983334740763`*^9}, {3.703500017339568*^9, 3.703500022536058*^9}, {
+   3.7035000902292643`*^9, 3.7035001003460283`*^9}, {3.703500138916791*^9, 
+   3.703500183458699*^9}, {3.70350025813159*^9, 3.7035003089985857`*^9}, {
+   3.7035003753359833`*^9, 3.703500404608539*^9}, 3.7035004877280684`*^9, {
+   3.703500537974244*^9, 3.7035005483341656`*^9}, {3.70350068037738*^9, 
+   3.703500751548421*^9}, {3.7035008013757052`*^9, 3.703500804630879*^9}, {
+   3.7035009489599576`*^9, 3.70350095208605*^9}, {3.7035021197890687`*^9, 
+   3.70350212365867*^9}, {3.703502292853794*^9, 3.7035023108678284`*^9}, 
+   3.703502404180168*^9, 3.7035037029830937`*^9, {3.703503737498146*^9, 
+   3.703503739994815*^9}, {3.703503778741706*^9, 3.703503782032897*^9}, {
+   3.703504512323697*^9, 3.703504515438775*^9}, {3.703504650536738*^9, 
+   3.7035046693312817`*^9}, {3.7035049633967485`*^9, 3.703504975318713*^9}, 
+   3.7035050424980545`*^9, {3.703505118247668*^9, 3.7035051285059834`*^9}, {
+   3.7035052258770323`*^9, 3.7035052564264464`*^9}, {3.7035053257511578`*^9, 
+   3.703505349495021*^9}},
+ EmphasizeSyntaxErrors->
+  True,ExpressionUUID->"cb36ded4-4009-439d-a8a5-8580d78cfbda"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035046632992525`*^9, 
+  3.7035046633442755`*^9}},ExpressionUUID->"69c1b57b-35ce-44e3-8de6-\
+f7ebf66ac0e4"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035024636233883`*^9, 3.7035024646911016`*^9}, 
+   3.7035038210029306`*^9},ExpressionUUID->"bc61fd5b-677f-4160-a343-\
+c4b78ac33d3c"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035023130783052`*^9, 
+  3.703502313164358*^9}},ExpressionUUID->"139f834b-e23a-4412-8d4b-\
+ed5fb4f2cdc5"],
+
+Cell[BoxData[
+ RowBox[{"Show", "[", 
+  RowBox[{"e", ",", "ee"}], "]"}]], "Input",
+ CellChangeTimes->{{3.7035049862931466`*^9, 
+  3.7035050125570593`*^9}},ExpressionUUID->"5c2d02af-8963-4de5-bc9a-\
+6b887dd51f1d"],
+
+Cell[BoxData[
+ TagBox[
+  GraphicsBox[{{{{{}, {}, 
+       TagBox[
+        {RGBColor[0, 
+          NCache[
+           Rational[2, 3], 0.6666666666666666], 
+          NCache[
+           Rational[2, 3], 0.6666666666666666]], Thickness[0.005], Opacity[
+         1.], LineBox[CompressedData["
+1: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
+          "]]},
+        Annotation[#, "Charting`Private`Tag$47813#1"]& ], 
+       TagBox[
+        {RGBColor[0, 0, 
+          NCache[
+           Rational[2, 3], 0.6666666666666666]], Thickness[0.005], Opacity[
+         1.], LineBox[CompressedData["
+1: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
+qQ==
+          "]]},
+        Annotation[#, "Charting`Private`Tag$47813#2"]& ]}, {}, {}}, {{}, {{}, 
+       {RGBColor[1, 0, 0], PointSize[0.012833333333333334`], 
+        AbsoluteThickness[1.6], 
+        PointBox[{{0.101, 0.1603}, {0.2039, 0.2777}, {0.3019, 0.3645}, {
+         0.3948, 0.4334}, {0.6092, 0.5252}, {0.7968, 0.5891}, {1., 0.635}, {
+         2.0181, 0.76}, {2.9266, 0.8161}, {4.0725, 0.8544}, {6.0293, 
+         0.8926}, {9.8973, 0.918}, {19.9732, 
+         0.951}}]}, {}}, {}, {}, {{}, {}}, {{}, {}}}}, InsetBox[
+     TemplateBox[{"\"currentmodel\"","\"\[Pi]xy\""},
+      "LineLegend",
+      DisplayFunction->(FormBox[
+        FrameBox[
+         StyleBox[
+          StyleBox[
+           PaneBox[
+            TagBox[
+             GridBox[{{
+                TagBox[
+                 GridBox[{{
+                    GraphicsBox[{{
+                    Directive[
+                    EdgeForm[
+                    Directive[
+                    Opacity[0.3], 
+                    GrayLevel[0]]], 
+                    PointSize[0.5], 
+                    AbsoluteThickness[1.6], 
+                    RGBColor[0, 
+                    NCache[
+                    Rational[2, 3], 0.6666666666666666], 
+                    NCache[
+                    Rational[2, 3], 0.6666666666666666]], 
+                    Thickness[0.09]], {
+                    LineBox[{{0, 10}, {20, 10}}]}}, {
+                    Directive[
+                    EdgeForm[
+                    Directive[
+                    Opacity[0.3], 
+                    GrayLevel[0]]], 
+                    PointSize[0.5], 
+                    AbsoluteThickness[1.6], 
+                    RGBColor[0, 
+                    NCache[
+                    Rational[2, 3], 0.6666666666666666], 
+                    NCache[
+                    Rational[2, 3], 0.6666666666666666]], 
+                    Thickness[0.09]], {}}}, AspectRatio -> Full, 
+                    ImageSize -> {20, 10}, PlotRangePadding -> None, 
+                    ImagePadding -> Automatic, 
+                    BaselinePosition -> (Scaled[0.038000000000000006`] -> 
+                    Baseline)], #}, {
+                    GraphicsBox[{{
+                    Directive[
+                    EdgeForm[
+                    Directive[
+                    Opacity[0.3], 
+                    GrayLevel[0]]], 
+                    PointSize[0.5], 
+                    AbsoluteThickness[1.6], 
+                    RGBColor[
+                    NCache[
+                    Rational[1, 3], 0.3333333333333333], 
+                    NCache[
+                    Rational[1, 3], 0.3333333333333333], 1], 
+                    Thickness[0.09]], {
+                    LineBox[{{0, 10}, {20, 10}}]}}, {
+                    Directive[
+                    EdgeForm[
+                    Directive[
+                    Opacity[0.3], 
+                    GrayLevel[0]]], 
+                    PointSize[0.5], 
+                    AbsoluteThickness[1.6], 
+                    RGBColor[
+                    NCache[
+                    Rational[1, 3], 0.3333333333333333], 
+                    NCache[
+                    Rational[1, 3], 0.3333333333333333], 1], 
+                    Thickness[0.09]], {}}}, AspectRatio -> Full, 
+                    ImageSize -> {20, 10}, PlotRangePadding -> None, 
+                    ImagePadding -> Automatic, 
+                    BaselinePosition -> (Scaled[0.038000000000000006`] -> 
+                    Baseline)], #2}}, 
+                  GridBoxAlignment -> {
+                   "Columns" -> {Center, Left}, "Rows" -> {{Baseline}}}, 
+                  AutoDelete -> False, 
+                  GridBoxDividers -> {
+                   "Columns" -> {{False}}, "Rows" -> {{False}}}, 
+                  GridBoxItemSize -> {
+                   "Columns" -> {{All}}, "Rows" -> {{All}}}, 
+                  GridBoxSpacings -> {
+                   "Columns" -> {{0.5}}, "Rows" -> {{0.8}}}], "Grid"]}}, 
+              GridBoxAlignment -> {"Columns" -> {{Left}}, "Rows" -> {{Top}}}, 
+              AutoDelete -> False, 
+              GridBoxItemSize -> {
+               "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+              GridBoxSpacings -> {"Columns" -> {{1}}, "Rows" -> {{0}}}], 
+             "Grid"], Alignment -> Left, AppearanceElements -> None, 
+            ImageSizeAction -> "ResizeToFit"], LineIndent -> 0, StripOnInput -> 
+           False], {FontSize -> 12, FontFamily -> "Arial"}, StripOnInput -> 
+          False], Background -> Automatic, RoundingRadius -> 5, 
+         ContentPadding -> True, FrameMargins -> {{5, 5}, {5, 5}}, FrameStyle -> 
+         Thickness[0.01], StripOnInput -> False], TraditionalForm]& ),
+      Editable->True,
+      InterpretationFunction:>(RowBox[{"LineLegend", "[", 
+         RowBox[{
+           RowBox[{"{", 
+             RowBox[{
+               RowBox[{"Directive", "[", 
+                 RowBox[{
+                   InterpretationBox[
+                    ButtonBox[
+                    TooltipBox[
+                    GraphicsBox[{{
+                    GrayLevel[0], 
+                    RectangleBox[{0, 0}]}, {
+                    GrayLevel[0], 
+                    RectangleBox[{1, -1}]}, {
+                    RGBColor[0, 
+                    Rational[2, 3], 
+                    Rational[2, 3]], 
+                    RectangleBox[{0, -1}, {2, 1}]}}, AspectRatio -> 1, Frame -> 
+                    True, FrameStyle -> 
+                    RGBColor[0., 0.4444444444444444, 0.4444444444444444], 
+                    FrameTicks -> None, PlotRangePadding -> None, ImageSize -> 
+                    Dynamic[{
+                    Automatic, 1.35 CurrentValue["FontCapHeight"]/
+                    AbsoluteCurrentValue[Magnification]}]], 
+                    "RGBColor[0, 2/3, 2/3]"], Appearance -> None, 
+                    BaseStyle -> {}, BaselinePosition -> Baseline, 
+                    DefaultBaseStyle -> {}, ButtonFunction :> 
+                    With[{Typeset`box$ = EvaluationBox[]}, 
+                    If[
+                    Not[
+                    AbsoluteCurrentValue["Deployed"]], 
+                    SelectionMove[Typeset`box$, All, Expression]; 
+                    FrontEnd`Private`$ColorSelectorInitialAlpha = 1; 
+                    FrontEnd`Private`$ColorSelectorInitialColor = RGBColor[0, 
+                    Rational[2, 3], 
+                    Rational[2, 3]]; 
+                    FrontEnd`Private`$ColorSelectorUseMakeBoxes = True; 
+                    MathLink`CallFrontEnd[
+                    FrontEnd`AttachCell[Typeset`box$, 
+                    FrontEndResource["RGBColorValueSelector"], {
+                    0, {Left, Bottom}}, {Left, Top}, 
+                    "ClosingActions" -> {
+                    "SelectionDeparture", "ParentChanged", 
+                    "EvaluatorQuit"}]]]], BaseStyle -> Inherited, Evaluator -> 
+                    Automatic, Method -> "Preemptive"], 
+                    RGBColor[0, 
+                    Rational[2, 3], 
+                    Rational[2, 3]], Editable -> False, Selectable -> False], 
+                   ",", 
+                   RowBox[{"Thickness", "[", "0.005`", "]"}]}], "]"}], ",", 
+               RowBox[{"Directive", "[", 
+                 RowBox[{
+                   InterpretationBox[
+                    ButtonBox[
+                    TooltipBox[
+                    GraphicsBox[{{
+                    GrayLevel[0], 
+                    RectangleBox[{0, 0}]}, {
+                    GrayLevel[0], 
+                    RectangleBox[{1, -1}]}, {
+                    RGBColor[
+                    Rational[1, 3], 
+                    Rational[1, 3], 1], 
+                    RectangleBox[{0, -1}, {2, 1}]}}, AspectRatio -> 1, Frame -> 
+                    True, FrameStyle -> 
+                    RGBColor[
+                    0.2222222222222222, 0.2222222222222222, 
+                    0.6666666666666666], FrameTicks -> None, PlotRangePadding -> 
+                    None, ImageSize -> 
+                    Dynamic[{
+                    Automatic, 1.35 CurrentValue["FontCapHeight"]/
+                    AbsoluteCurrentValue[Magnification]}]], 
+                    "RGBColor[1/3, 1/3, 1]"], Appearance -> None, 
+                    BaseStyle -> {}, BaselinePosition -> Baseline, 
+                    DefaultBaseStyle -> {}, ButtonFunction :> 
+                    With[{Typeset`box$ = EvaluationBox[]}, 
+                    If[
+                    Not[
+                    AbsoluteCurrentValue["Deployed"]], 
+                    SelectionMove[Typeset`box$, All, Expression]; 
+                    FrontEnd`Private`$ColorSelectorInitialAlpha = 1; 
+                    FrontEnd`Private`$ColorSelectorInitialColor = RGBColor[
+                    Rational[1, 3], 
+                    Rational[1, 3], 1]; 
+                    FrontEnd`Private`$ColorSelectorUseMakeBoxes = True; 
+                    MathLink`CallFrontEnd[
+                    FrontEnd`AttachCell[Typeset`box$, 
+                    FrontEndResource["RGBColorValueSelector"], {
+                    0, {Left, Bottom}}, {Left, Top}, 
+                    "ClosingActions" -> {
+                    "SelectionDeparture", "ParentChanged", 
+                    "EvaluatorQuit"}]]]], BaseStyle -> Inherited, Evaluator -> 
+                    Automatic, Method -> "Preemptive"], 
+                    RGBColor[
+                    Rational[1, 3], 
+                    Rational[1, 3], 1], Editable -> False, Selectable -> 
+                    False], ",", 
+                   RowBox[{"Thickness", "[", "0.005`", "]"}]}], "]"}]}], 
+             "}"}], ",", 
+           RowBox[{"{", 
+             RowBox[{#, ",", #2}], "}"}], ",", 
+           RowBox[{"LabelStyle", "\[Rule]", 
+             RowBox[{"{", 
+               RowBox[{"FontSize", "\[Rule]", "12"}], "}"}]}], ",", 
+           RowBox[{"LegendFunction", "\[Rule]", "\"Frame\""}], ",", 
+           RowBox[{"LegendLayout", "\[Rule]", "\"Column\""}]}], "]"}]& )], 
+     Scaled[{0.6206185567010309, 0.2587221095334684}], ImageScaled[{0, 1}],
+     BaseStyle->{FontSize -> Larger},
+     FormatType->StandardForm]},
+   AspectRatio->Full,
+   Axes->{True, True},
+   AxesLabel->{None, None},
+   AxesOrigin->{0, 0.7731461507322368},
+   AxesStyle->Directive[FontSize -> 20, 
+     GrayLevel[0]],
+   DisplayFunction->Identity,
+   Frame->{{True, True}, {True, True}},
+   FrameLabel->{{
+      FormBox[
+       InterpretationBox[
+        Cell[
+         BoxData[
+          FormBox[
+           StyleBox["\" \[Pi]xy \"", FontSize -> 25, 
+            GrayLevel[0], StripOnInput -> False], TextForm]], "InlineText"], 
+        Text[
+         Style[" \[Pi]xy ", FontSize -> 25, 
+          GrayLevel[0]]]], TraditionalForm], None}, {
+      FormBox[
+       InterpretationBox[
+        Cell[
+         BoxData[
+          FormBox[
+           StyleBox["\" kn \"", FontSize -> 25, 
+            GrayLevel[0], StripOnInput -> False], TextForm]], "InlineText"], 
+        Text[
+         Style[" kn ", FontSize -> 25, 
+          GrayLevel[0]]]], TraditionalForm], None}},
+   FrameStyle->Directive[FontSize -> 10, 
+     GrayLevel[0]],
+   FrameTicks->FrontEndValueCache[{{Automatic, 
+       Charting`ScaledFrameTicks[{Identity, Identity}]}, {Automatic, 
+       Charting`ScaledFrameTicks[{Identity, Identity}]}}, {{Automatic, {{0.8, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.85, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.9, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.95, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.05, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.75, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.76, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.77, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.78, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.79, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.81, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.82, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.83, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.84, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.86, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.87, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.88, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.89, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.91, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.92, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.93, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.94, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.96, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.97, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.98, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {0.99, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.01, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.02, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.03, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.04, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.06, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.07, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.08, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.09, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1.1, 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}}}, {Automatic, {{0., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {5., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {10., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {15., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {20., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.01, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {-5., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {-4., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {-3., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {-2., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {-1., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {1., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {2., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {3., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {4., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {6., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {7., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {8., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {9., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {11., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {12., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {13., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {14., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {16., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {17., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {18., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {19., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {21., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {22., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {23., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {24., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}, {25., 
+         FormBox[
+          InterpretationBox[
+           StyleBox[
+            
+            GraphicsBox[{}, ImageSize -> {0., 0.}, BaselinePosition -> 
+             Baseline], "CacheGraphics" -> False], 
+           Spacer[{0., 0.}], Selectable -> False], TraditionalForm], {0.005, 
+         0.}, {
+          AbsoluteThickness[0.1]}}}}}],
+   GridLines->{None, None},
+   GridLinesStyle->Directive[
+     GrayLevel[0.5, 0.4]],
+   ImagePadding->{{60., 5.}, {53., 4.}},
+   ImageSize->{550, 550},
+   Method->{
+    "DefaultBoundaryStyle" -> Automatic, "DefaultMeshStyle" -> 
+     AbsolutePointSize[6], "ScalingFunctions" -> None, 
+     "CoordinatesToolOptions" -> {"DisplayFunction" -> ({
+         (Identity[#]& )[
+          Part[#, 1]], 
+         (Identity[#]& )[
+          Part[#, 2]]}& ), "CopiedValueFunction" -> ({
+         (Identity[#]& )[
+          Part[#, 1]], 
+         (Identity[#]& )[
+          Part[#, 2]]}& )}},
+   PlotRange->{{-0.41666666666666674`, 20.416666666666668`}, {
+    0.7566887735974155, 1.0858363162938418`}},
+   PlotRangeClipping->True,
+   PlotRangePadding->Automatic,
+   Ticks->{Automatic, Automatic}],
+  InterpretTemplate[Legended[
+    Graphics[{{{{{}, {}, 
+         Annotation[{
+           Directive[
+            Opacity[1.], 
+            AbsoluteThickness[1.6], 
+            RGBColor[0, 
+             Rational[2, 3], 
+             Rational[2, 3]], 
+            Thickness[0.005]], 
+           Line[CompressedData["
+1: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
+            "]]}, "Charting`Private`Tag$47813#1"], 
+         Annotation[{
+           Directive[
+            Opacity[1.], 
+            AbsoluteThickness[1.6], 
+            RGBColor[0, 0, 
+             Rational[2, 3]], 
+            Thickness[0.005]], 
+           Line[CompressedData["
+1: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
+qQ==
+            "]]}, "Charting`Private`Tag$47813#2"]}}, {}, {}}, {{}, {{{}, {
+          Hue[0.67, 0.6, 0.6], 
+          Directive[
+           PointSize[0.012833333333333334`], 
+           AbsoluteThickness[1.6], 
+           RGBColor[1, 0, 0]], 
+          
+          Point[{{0.101, 0.1603}, {0.2039, 0.2777}, {0.3019, 0.3645}, {0.3948,
+            0.4334}, {0.6092, 0.5252}, {0.7968, 0.5891}, {1., 0.635}, {2.0181,
+            0.76}, {2.9266, 0.8161}, {4.0725, 0.8544}, {6.0293, 0.8926}, {
+           9.8973, 0.918}, {19.9732, 
+           0.951}}]}, {}}}, {}, {}, {{}, {}}, {{}, {}}}}, {
+     DisplayFunction -> Identity, Ticks -> {Automatic, Automatic}, 
+      AxesOrigin -> {0, 0.7731461507322368}, FrameTicks -> {{Automatic, 
+         Charting`ScaledFrameTicks[{Identity, Identity}]}, {Automatic, 
+         Charting`ScaledFrameTicks[{Identity, Identity}]}}, 
+      GridLines -> {None, None}, DisplayFunction -> Identity, 
+      PlotRangePadding -> {{
+         Scaled[0.02], 
+         Scaled[0.02]}, {
+         Scaled[0.05], 
+         Scaled[0.05]}}, PlotRangeClipping -> True, ImagePadding -> All, 
+      DisplayFunction -> Identity, AspectRatio -> Full, Axes -> {True, True}, 
+      AxesLabel -> {None, None}, AxesOrigin -> {0, 0.7731461507322368}, 
+      AxesStyle -> Directive[FontSize -> 20, 
+        GrayLevel[0]], DisplayFunction :> Identity, 
+      Frame -> {{True, True}, {True, True}}, FrameLabel -> {{
+         Text[
+          Style[" \[Pi]xy ", FontSize -> 25, 
+           GrayLevel[0]]], None}, {
+         Text[
+          Style[" kn ", FontSize -> 25, 
+           GrayLevel[0]]], None}}, FrameStyle -> Directive[FontSize -> 10, 
+        GrayLevel[0]], 
+      FrameTicks -> {{Automatic, Automatic}, {Automatic, Automatic}}, 
+      GridLines -> {None, None}, GridLinesStyle -> Directive[
+        GrayLevel[0.5, 0.4]], ImageSize -> {550, 550}, 
+      Method -> {
+       "DefaultBoundaryStyle" -> Automatic, "DefaultMeshStyle" -> 
+        AbsolutePointSize[6], "ScalingFunctions" -> None, 
+        "CoordinatesToolOptions" -> {"DisplayFunction" -> ({
+            (Identity[#]& )[
+             Part[#, 1]], 
+            (Identity[#]& )[
+             Part[#, 2]]}& ), "CopiedValueFunction" -> ({
+            (Identity[#]& )[
+             Part[#, 1]], 
+            (Identity[#]& )[
+             Part[#, 2]]}& )}}, 
+      PlotRange -> {{0, 20}, {0.7731461507322368, 1.0693789391590205`}}, 
+      PlotRangeClipping -> True, PlotRangePadding -> {{
+         Scaled[0.02], 
+         Scaled[0.02]}, {
+         Scaled[0.02], 
+         Scaled[0.02]}}, Ticks -> {Automatic, Automatic}}], 
+    Placed[
+     Unevaluated[
+      LineLegend[{
+        Directive[
+         RGBColor[0, 
+          Rational[2, 3], 
+          Rational[2, 3]], 
+         Thickness[0.005]], 
+        Directive[
+         RGBColor[
+          Rational[1, 3], 
+          Rational[1, 3], 1], 
+         Thickness[0.005]]}, {"currentmodel", "\[Pi]xy"}, 
+       LabelStyle -> {FontSize -> 12}, LegendFunction -> "Frame", 
+       LegendLayout -> "Column"]], {
+      Scaled[{0.2, 0.35}], {0, 1}}, Identity]]& ],
+  AutoDelete->True,
+  Editable->True,
+  SelectWithContents->False,
+  Selectable->True]], "Input",
+ CellChangeTimes->{{3.703505361953342*^9, 
+  3.7035053629460077`*^9}},ExpressionUUID->"40044763-ff70-4df0-a38c-\
+21291e6b5351"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035053394272995`*^9, 
+  3.703505365114472*^9}},ExpressionUUID->"01a53785-244c-4504-8454-\
+9c3a3f6f774a"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.703505306682424*^9, 
+  3.7035053130506735`*^9}},ExpressionUUID->"11a75c05-5ae5-4c82-81b7-\
+b64eb4040132"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035051451370935`*^9, 3.703505146263844*^9}, 
+   3.703505311687763*^9},ExpressionUUID->"db7f10ca-0ab7-49b3-a724-\
+3b82d7cf1db5"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035050291061153`*^9, 3.70350503009077*^9}, 
+   3.7035051398315535`*^9},ExpressionUUID->"31ab2397-f4f1-4559-a7a0-\
+569992275679"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.703504632991001*^9, 
+  3.7035046613549533`*^9}},ExpressionUUID->"f420d8ff-2595-4260-b236-\
+c461a320078a"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.70350097657341*^9, 
+  3.703500976617436*^9}},ExpressionUUID->"679d17c3-cbae-4f13-9018-\
+778f30b8f420"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.703500812769314*^9, 3.7035008136759195`*^9}, 
+   3.7035009746040945`*^9},ExpressionUUID->"e54308b7-42d7-4315-97c9-\
+e396698a5a1b"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.703500761121812*^9, 3.703500762131488*^9}, 
+   3.7035009735453854`*^9},ExpressionUUID->"03f63ae8-6e6a-4861-82cc-\
+fcf76367149e"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035007297528563`*^9, 3.703500730692484*^9}, 
+   3.7035009724506493`*^9},ExpressionUUID->"f78b1825-72c9-4af5-9246-\
+e2a12a7ef76d"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035005945120134`*^9, 3.703500595515689*^9}, 
+   3.703500971232842*^9},ExpressionUUID->"229cac1d-4a73-4136-a6fd-\
+27dc41d83388"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.7035005592244444`*^9, 
+  3.7035005869349537`*^9}},ExpressionUUID->"6c8f5efc-09f3-4791-8b33-\
+189343a869bb"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.703500500944903*^9, 3.703500503003271*^9}, 
+   3.703500585455966*^9},ExpressionUUID->"ffd6a7d0-d427-44d9-931c-\
+b38eb88c9a2d"]
+},
+WindowSize->{759, 541},
+WindowMargins->{{Automatic, 255}, {38, Automatic}},
+FrontEndVersion->"11.1 for Microsoft Windows (64-bit) (April 18, 2017)",
+StyleDefinitions->"Default.nb"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[558, 20, 7631, 183, 591, "Input", "ExpressionUUID" -> \
+"cb36ded4-4009-439d-a8a5-8580d78cfbda"],
+Cell[8192, 205, 156, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"69c1b57b-35ce-44e3-8de6-f7ebf66ac0e4"],
+Cell[8351, 210, 181, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"bc61fd5b-677f-4160-a343-c4b78ac33d3c"],
+Cell[8535, 215, 154, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"139f834b-e23a-4412-8d4b-ed5fb4f2cdc5"],
+Cell[8692, 220, 211, 5, 30, InheritFromParent, "ExpressionUUID" -> \
+"5c2d02af-8963-4de5-bc9a-6b887dd51f1d"],
+Cell[8906, 227, 53559, 1221, 565, InheritFromParent, "ExpressionUUID" -> \
+"40044763-ff70-4df0-a38c-21291e6b5351"],
+Cell[62468, 1450, 154, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"01a53785-244c-4504-8454-9c3a3f6f774a"],
+Cell[62625, 1455, 154, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"11a75c05-5ae5-4c82-81b7-b64eb4040132"],
+Cell[62782, 1460, 177, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"db7f10ca-0ab7-49b3-a724-3b82d7cf1db5"],
+Cell[62962, 1465, 178, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"31ab2397-f4f1-4559-a7a0-569992275679"],
+Cell[63143, 1470, 154, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"f420d8ff-2595-4260-b236-c461a320078a"],
+Cell[63300, 1475, 151, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"679d17c3-cbae-4f13-9018-778f30b8f420"],
+Cell[63454, 1480, 179, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"e54308b7-42d7-4315-97c9-e396698a5a1b"],
+Cell[63636, 1485, 177, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"03f63ae8-6e6a-4861-82cc-fcf76367149e"],
+Cell[63816, 1490, 179, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"f78b1825-72c9-4af5-9246-e2a12a7ef76d"],
+Cell[63998, 1495, 177, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"229cac1d-4a73-4136-a6fd-27dc41d83388"],
+Cell[64178, 1500, 156, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"6c8f5efc-09f3-4791-8b33-189343a869bb"],
+Cell[64337, 1505, 175, 3, 30, InheritFromParent, "ExpressionUUID" -> \
+"ffd6a7d0-d427-44d9-931c-b38eb88c9a2d"]
+}
+]
+*)
+

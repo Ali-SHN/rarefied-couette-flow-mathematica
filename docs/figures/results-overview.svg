@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='520' viewBox='0 0 1200 520' role='img' aria-labelledby='title desc'>
+  <title id='title'>Rarefied Couette flow result overview</title>
+  <desc id='desc'>Benchmark shear-stress data across Knudsen regimes and normalized velocity profiles from the included parameter sweep.</desc>
+  <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop stop-color='#081B33'/><stop offset='1' stop-color='#123D5A'/></linearGradient></defs>
+  <rect width='1200' height='520' rx='24' fill='url(#bg)'/>
+  <text x='60' y='58' fill='#FFFFFF' font-family='Segoe UI,Arial,sans-serif' font-size='27' font-weight='700'>Rarefied Couette flow Â· reproducibility overview</text>
+  <text x='60' y='88' fill='#B9D8EA' font-family='Segoe UI,Arial,sans-serif' font-size='16'>Analytical comparisons and parameter-sweep records included with the Mathematica notebooks</text>
+  <rect x='55' y='103' width='500' height='360' rx='16' fill='#FFFFFF'/>
+  <rect x='645' y='103' width='500' height='360' rx='16' fill='#FFFFFF'/>
+  <text x='90' y='145' fill='#17324D' font-family='Segoe UI,Arial,sans-serif' font-size='20' font-weight='700'>Asymptotic shear-stress comparisons</text>
+  <text x='680' y='145' fill='#17324D' font-family='Segoe UI,Arial,sans-serif' font-size='20' font-weight='700'>Normalized velocity profiles</text>
+  <line x1='90' y1='425' x2='520' y2='425' stroke='#9DAFBC'/><line x1='90' y1='125' x2='90' y2='425' stroke='#9DAFBC'/>
+  <line x1='680' y1='425' x2='1110' y2='425' stroke='#9DAFBC'/><line x1='680' y1='125' x2='680' y2='425' stroke='#9DAFBC'/>
+  <polyline points='90.00,125.00 90.22,133.01 90.42,139.87 90.87,153.05 91.87,179.38 93.04,203.99 94.13,222.88 96.23,251.51 98.39,275.00 102.88,305.35 106.81,325.94 111.35,340.84 132.47,376.90 153.91,392.93 175.38,400.97 218.36,410.70 261.42,415.84 307.17,418.71 420.66,422.70 520.00,425.00' fill='none' stroke='#1E88E5' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/>
+  <polyline points='91.96,376.54 94.17,341.05 96.28,314.81 98.28,293.98 102.89,266.23 106.92,246.92 111.30,233.04 133.20,195.25 152.74,178.30 177.39,166.72 219.48,155.17 302.68,147.49 519.42,137.52' fill='none' stroke='#E15759' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/>
+  <polyline points='681.01,425.00 695.18,413.12 723.50,392.06 756.89,368.29 808.47,332.60 853.02,303.33 895.51,274.98 944.08,242.08 978.49,221.03 1,015.90,193.59 1,050.31,170.74 1,078.63,150.60 1,110.00,125.00' fill='none' stroke='#003F5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.92'/>
+  <polyline points='681.01,381.09 709.34,362.79 729.54,351.82 752.84,339.94 782.17,326.22 805.47,315.26 840.85,299.70 863.13,289.62 879.32,282.32 895.51,275.90 921.80,264.01 956.21,248.46 978.49,237.50 995.70,231.08 1,008.84,224.69 1,041.22,208.23 1,071.57,192.67 1,110.00,169.82' fill='none' stroke='#2F4B7C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.92'/>
+  <polyline points='681.01,358.24 713.35,341.77 758.92,324.39 796.33,309.75 826.69,298.79 858.05,287.82 895.51,275.90 926.87,264.01 962.30,252.13 995.70,240.25 1,030.06,229.28 1,064.47,216.44 1,086.75,205.47 1,105.99,195.42' fill='none' stroke='#665191' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.92'/>
+  <polyline points='681.01,330.81 719.44,317.97 747.76,309.75 778.11,302.45 810.50,294.20 836.83,288.70 848.96,285.07 876.27,279.57 895.51,274.98 923.83,267.68 948.14,263.10 964.33,258.55 988.59,253.05 1,006.81,248.46 1,036.15,241.16 1,081.68,229.28 1,102.94,221.94 1,110.00,220.11' fill='none' stroke='#A05195' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.92'/>
+  <polyline points='681.99,313.42 710.35,307.92 737.66,301.54 756.89,298.79 785.22,293.28 819.63,287.82 842.88,285.07 865.16,278.65 889.42,274.98 913.73,271.35 947.12,267.68 961.28,264.93 978.49,262.18 1,003.77,257.63 1,023.00,253.96 1,045.24,250.30 1,063.46,246.63 1,082.69,243.00 1,104.97,237.50 1,110.00,236.58' fill='none' stroke='#D45087' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.92'/>
+  <polyline points='680.00,300.62 715.38,296.04 737.66,293.28 754.87,291.45 779.13,287.82 808.47,285.07 835.82,282.32 859.07,278.65 880.33,276.82 895.51,274.98 909.67,274.06 926.87,271.35 950.12,267.68 966.31,265.85 983.52,265.85 1,003.77,264.01 1,024.02,261.26 1,045.24,258.55 1,067.52,254.88 1,091.78,253.05 1,110.00,250.30' fill='none' stroke='#F95D6A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='0.92'/>
+  <text x='305' y='453' text-anchor='middle' fill='#536878' font-family='Segoe UI,Arial,sans-serif' font-size='14'>Knudsen number</text>
+  <text x='895' y='453' text-anchor='middle' fill='#536878' font-family='Segoe UI,Arial,sans-serif' font-size='14'>Normalized transverse coordinate</text>
+</svg>

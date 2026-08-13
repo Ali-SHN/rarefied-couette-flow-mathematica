@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Rarefied Couette Flow Across Knudsen Regimes"
+type: software
+authors:
+  - family-names: "Sharifian"
+    given-names: "Ali"
+repository-code: "https://github.com/Ali-SHN/rarefied-couette-flow-mathematica"
+url: "https://github.com/Ali-SHN/rarefied-couette-flow-mathematica"
+version: 1.0.0
+date-released: 2026-08-13
+keywords:
+  - microfluidics
+  - rarefied gas dynamics
+  - Couette flow
+  - Knudsen number
+  - kinetic theory
+  - Wolfram Mathematica
+references:
+  - type: book
+    title: "Microflows and Nanoflows: Fundamentals and Simulation"
+    authors:
+      - family-names: "Karniadakis"
+        given-names: "George Em"
+      - family-names: "Beskok"
+        given-names: "Ali"
+      - family-names: "Aluru"
+        given-names: "Narayan R."
+    year: 2005
+    doi: "10.1007/0-387-28676-4"
